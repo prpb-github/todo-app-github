@@ -1,0 +1,51 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+  color: black;
+}
+
+input{
+  border-radius: 6px;
+  border: 2px red solid;
+  outline: none;
+  transition: all 0.6s;
+}
+input:focus{
+  border-radius: 6px;
+  border: 2px green solid;
+}
+
+button{
+  outline: none;
+  transition: all 0.6s;
+  margin-left: 20px;
+}
+button#add{
+  background-color: rgb(0, 255, 0);
+}
+button#add:hover{
+  background-color: rgb(0, 180, 0);
+  border: 0.5px rgb(0, 181, 0) solid;
+}
+button#delete{
+  background-color: rgb(255, 0, 0);
+}
+button#delete:hover{
+  background-color: rgb(180, 0, 0);
+  border: 0.5px rgb(180, 0, 0) solid;
+}
+
+#title{
+  border-bottom: 3px gray solid;
+}
+.section{
+  border-radius: 12px;
+  box-shadow: 10px 10px 30px gray;
+  padding: 10px;
+  margin-top: 8px;
+}
+ul{
+  list-style-type: none;
+}
